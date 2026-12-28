@@ -1,0 +1,784 @@
+{
+ "version": "0.1",
+ "date": "2026-12-28",
+ "basis": "SOURCES-DRAFT-2026-12-28.md Tier 3 table; town labels debated convention (Ludington 2018), valley framing beats borders; UNESCO 02259 has no regional taxonomy",
+ "rule": "Regional name = design type, not provenance. Designs travel. Uncertain stays uncertain, no lean. Seller claim never scored.",
+ "feature_schema": {
+  "ground_color_family": [
+   "cream_white",
+   "pale",
+   "red",
+   "magenta_raspberry",
+   "purple",
+   "yellow_green_colored",
+   "dark_madder",
+   "black",
+   "dark",
+   "unknown"
+  ],
+  "ground_material": [
+   "cotton",
+   "silk",
+   "wool_broadcloth",
+   "velvet_plush_felt",
+   "linen",
+   "unknown"
+  ],
+  "layout": [
+   "field_border",
+   "repeat_medallions",
+   "central_medallion",
+   "rosette_grid",
+   "compartmented",
+   "garment_bands",
+   "tuskiiz_wall_hanging",
+   "small_format",
+   "unknown"
+  ],
+  "motif_scale": [
+   "huge",
+   "large",
+   "medium",
+   "fine_small",
+   "unknown"
+  ],
+  "motif_types": [
+   "concentric_disc_oy",
+   "rosette",
+   "naturalistic_flower",
+   "pomegranate",
+   "boteh",
+   "ram_horn",
+   "geometric_gol",
+   "flowering_branch",
+   "star_medallion",
+   "serrated_leaf",
+   "vine_scroll",
+   "chor_chirog"
+  ],
+  "border_type": [
+   "wide_floral",
+   "vine",
+   "flower",
+   "chor_chirog",
+   "tribal_band",
+   "none",
+   "unknown"
+  ],
+  "coverage": [
+   "dense_full",
+   "medium",
+   "airy_open",
+   "unknown"
+  ],
+  "palette": [
+   "soft_subdued",
+   "red_green",
+   "raspberry_blue",
+   "saturated_bright",
+   "madder_indigo",
+   "multicolor_metallic",
+   "unknown"
+  ],
+  "stitch": [
+   "basma",
+   "kanda_khayol",
+   "iroqi",
+   "chain",
+   "mixed",
+   "tambour_hook_chain",
+   "padded_satin_relief",
+   "loop",
+   "unknown"
+  ],
+  "object_type": [
+   "panel_cover",
+   "garment",
+   "bag",
+   "wall_hanging",
+   "unknown"
+  ]
+ },
+ "types": [
+  {
+   "id": "tashkent_palak",
+   "name": "Tashkent palak / oy-palak type",
+   "conflicts": [
+    "palak disappearance/revival single-source unverified",
+    "basma attribution weak guide-level"
+   ],
+   "signals": [
+    {
+     "field": "layout",
+     "values": [
+      "repeat_medallions"
+     ],
+     "weight": 3,
+     "note": "very large oy discs dominating field, counted repeats"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "concentric_disc_oy"
+     ],
+     "weight": 3,
+     "note": "oy moon/sun discs"
+    },
+    {
+     "field": "ground_color_family",
+     "values": [
+      "red",
+      "magenta_raspberry"
+     ],
+     "weight": 1,
+     "note": "red-dominated; later red base cloth"
+    },
+    {
+     "field": "border_type",
+     "values": [
+      "vine"
+     ],
+     "weight": 1,
+     "note": "simple vine border (FIRST-FIVE panel 1 observation)"
+    },
+    {
+     "field": "layout",
+     "values": [
+      "rosette_grid"
+     ],
+     "weight": 2,
+     "note": "repeat field shared with Samarkand-type; weak, flagged"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "rosette"
+     ],
+     "weight": 1,
+     "note": "repeat rosette field, weak"
+    }
+   ],
+   "against": [
+    {
+     "field": "ground_color_family",
+     "values": [
+      "cream_white",
+      "pale"
+     ],
+     "weight": 2,
+     "note": "pale airy ground points Nurata/Bukhara"
+    },
+    {
+     "field": "layout",
+     "values": [
+      "field_border"
+     ],
+     "weight": 1,
+     "note": "classic field+border not palak repeat"
+    }
+   ]
+  },
+  {
+   "id": "samarkand",
+   "name": "Samarkand rosette type",
+   "conflicts": [
+    "palette conflict: raspberry vs period split red+black on white",
+    "guide-level sources"
+   ],
+   "signals": [
+    {
+     "field": "layout",
+     "values": [
+      "rosette_grid"
+     ],
+     "weight": 2,
+     "note": "large few bold rosettes"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "rosette"
+     ],
+     "weight": 2,
+     "note": "bold rosettes, serrated leaf hoops"
+    },
+    {
+     "field": "ground_color_family",
+     "values": [
+      "magenta_raspberry",
+      "red"
+     ],
+     "weight": 1,
+     "note": "raspberry reported, conflict flagged"
+    },
+    {
+     "field": "motif_scale",
+     "values": [
+      "huge",
+      "large"
+     ],
+     "weight": 1,
+     "note": "very large bold"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "basma"
+     ],
+     "weight": 2,
+     "note": "mostly basma couching reported"
+    },
+    {
+     "field": "layout",
+     "values": [
+      "central_medallion"
+     ],
+     "weight": 1,
+     "note": "bold sparse central rosette possible"
+    }
+   ],
+   "against": [
+    {
+     "field": "coverage",
+     "values": [
+      "airy_open"
+     ],
+     "weight": 1,
+     "note": "simpler/bolder than Bukhara, not airy Nurata"
+    }
+   ]
+  },
+  {
+   "id": "shakhrisabz",
+   "name": "Shakhrisabz colored-ground type",
+   "conflicts": [
+    "iroqi vs kanda-khayol both claimed; San'at: kanda-khayol preferred, also basma/yurma/iroki"
+   ],
+   "signals": [
+    {
+     "field": "ground_color_family",
+     "values": [
+      "purple",
+      "yellow_green_colored",
+      "magenta_raspberry"
+     ],
+     "weight": 2,
+     "note": "colored grounds incl purple/yellow/green"
+    },
+    {
+     "field": "ground_color_family",
+     "values": [
+      "purple"
+     ],
+     "weight": 1,
+     "note": "purple specifically named marker"
+    },
+    {
+     "field": "layout",
+     "values": [
+      "central_medallion"
+     ],
+     "weight": 3,
+     "note": "big central medallion, carpet-like"
+    },
+    {
+     "field": "coverage",
+     "values": [
+      "dense_full"
+     ],
+     "weight": 2,
+     "note": "densest, little ground visible"
+    },
+    {
+     "field": "motif_scale",
+     "values": [
+      "huge",
+      "large"
+     ],
+     "weight": 1,
+     "note": "large scale"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "kanda_khayol",
+      "iroqi"
+     ],
+     "weight": 2,
+     "note": "both claimed, conflict flagged"
+    },
+    {
+     "field": "border_type",
+     "values": [
+      "chor_chirog"
+     ],
+     "weight": 2,
+     "note": "chor-chirog four-lamps border"
+    }
+   ],
+   "against": [
+    {
+     "field": "ground_color_family",
+     "values": [
+      "cream_white",
+      "pale"
+     ],
+     "weight": 2,
+     "note": "light ground against colored-ground profile"
+    }
+   ]
+  },
+  {
+   "id": "bukhara",
+   "name": "Bukhara floral field+border type",
+   "conflicts": [
+    "fine chain (Met) vs 'Bukhara stitch'=basma/kanda couching eponym; eponym is not town stitch",
+    "museum over-attribution possible: 24/39 CC0 reference pieces labelled Bukhara"
+   ],
+   "signals": [
+    {
+     "field": "layout",
+     "values": [
+      "field_border"
+     ],
+     "weight": 2,
+     "note": "field+border, diamond-symmetric/centric"
+    },
+    {
+     "field": "border_type",
+     "values": [
+      "wide_floral"
+     ],
+     "weight": 2,
+     "note": "strong border rosettes"
+    },
+    {
+     "field": "ground_color_family",
+     "values": [
+      "cream_white",
+      "pale"
+     ],
+     "weight": 2,
+     "note": "light ground"
+    },
+    {
+     "field": "coverage",
+     "values": [
+      "dense_full",
+      "medium"
+     ],
+     "weight": 1,
+     "note": "dense fine controlled coverage"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "naturalistic_flower",
+      "pomegranate",
+      "serrated_leaf"
+     ],
+     "weight": 1,
+     "note": "floral/pomegranate, serrated-leaf vines"
+    },
+    {
+     "field": "palette",
+     "values": [
+      "red_green"
+     ],
+     "weight": 1,
+     "note": "red+green on light ground"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "chain"
+     ],
+     "weight": 1,
+     "note": "fine chain per Met, conflict flagged"
+    }
+   ],
+   "against": [
+    {
+     "field": "ground_color_family",
+     "values": [
+      "purple",
+      "magenta_raspberry",
+      "dark_madder",
+      "black"
+     ],
+     "weight": 2,
+     "note": "saturated/dark ground against classic light-ground profile"
+    }
+   ]
+  },
+  {
+   "id": "nurata",
+   "name": "Nurata pale central-medallion type",
+   "conflicts": [],
+   "signals": [
+    {
+     "field": "ground_color_family",
+     "values": [
+      "cream_white",
+      "pale"
+     ],
+     "weight": 2,
+     "note": "pale/light cotton"
+    },
+    {
+     "field": "layout",
+     "values": [
+      "central_medallion"
+     ],
+     "weight": 2,
+     "note": "central medallion/eight-pointed star"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "star_medallion",
+      "flowering_branch",
+      "naturalistic_flower"
+     ],
+     "weight": 1,
+     "note": "flowering shrubs, chor shohu yak moh"
+    },
+    {
+     "field": "coverage",
+     "values": [
+      "airy_open"
+     ],
+     "weight": 2,
+     "note": "airy, open"
+    },
+    {
+     "field": "palette",
+     "values": [
+      "soft_subdued"
+     ],
+     "weight": 2,
+     "note": "very soft/subdued, Met+guides agree"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "mixed"
+     ],
+     "weight": 1,
+     "note": "couching+chain+satin+buttonhole together (Met 07.72)"
+    }
+   ],
+   "against": [
+    {
+     "field": "palette",
+     "values": [
+      "saturated_bright"
+     ],
+     "weight": 2,
+     "note": "saturated palette against soft/subdued"
+    },
+    {
+     "field": "coverage",
+     "values": [
+      "dense_full"
+     ],
+     "weight": 1,
+     "note": "dense full coverage against airy"
+    }
+   ]
+  },
+  {
+   "id": "fergana",
+   "name": "Fergana naturalistic floral type",
+   "conflicts": [
+    "ground conflict: dark silk (Advantour) vs lighter/brighter (dealer)",
+    "stitch gap: not specified in opened sources",
+    "weakest profile, guide-level only"
+   ],
+   "signals": [
+    {
+     "field": "motif_types",
+     "values": [
+      "naturalistic_flower"
+     ],
+     "weight": 2,
+     "note": "naturalistic, refined graphic"
+    },
+    {
+     "field": "coverage",
+     "values": [
+      "airy_open",
+      "medium"
+     ],
+     "weight": 1,
+     "note": "restrained, open background, thin branches"
+    },
+    {
+     "field": "layout",
+     "values": [
+      "field_border"
+     ],
+     "weight": 1,
+     "note": "field+border floral possible"
+    },
+    {
+     "field": "ground_color_family",
+     "values": [
+      "cream_white",
+      "pale"
+     ],
+     "weight": 1,
+     "note": "lighter/brighter claim, conflict flagged"
+    }
+   ],
+   "against": []
+  },
+  {
+   "id": "tajik_khujand_istaravshan",
+   "name": "Tajik Khujand/Istaravshan type",
+   "conflicts": [
+    "no Khujand-vs-Istaravshan diagnostic found",
+    "Fergana Valley tradition shared with Kokand/Isfara/Khujand"
+   ],
+   "signals": [
+    {
+     "field": "layout",
+     "values": [
+      "field_border"
+     ],
+     "weight": 2,
+     "note": "broad border + floral rosette field"
+    },
+    {
+     "field": "border_type",
+     "values": [
+      "wide_floral"
+     ],
+     "weight": 1,
+     "note": "broad border"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "rosette",
+      "naturalistic_flower"
+     ],
+     "weight": 1,
+     "note": "floral rosette field, finely drawn close floral"
+    },
+    {
+     "field": "motif_scale",
+     "values": [
+      "medium",
+      "fine_small"
+     ],
+     "weight": 1,
+     "note": "finely drawn"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "basma",
+      "chain"
+     ],
+     "weight": 1,
+     "note": "bosma originally; zanjirduzi chain"
+    }
+   ],
+   "against": []
+  },
+  {
+   "id": "lakai",
+   "name": "Lakai type (adjacent, not town suzani)",
+   "conflicts": [],
+   "signals": [
+    {
+     "field": "ground_material",
+     "values": [
+      "wool_broadcloth"
+     ],
+     "weight": 2,
+     "note": "wool broadcloth"
+    },
+    {
+     "field": "ground_color_family",
+     "values": [
+      "red",
+      "black"
+     ],
+     "weight": 1,
+     "note": "red/black grounds"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "ram_horn",
+      "geometric_gol"
+     ],
+     "weight": 2,
+     "note": "ram-horn kasa kalkan, bold geometric"
+    },
+    {
+     "field": "layout",
+     "values": [
+      "small_format"
+     ],
+     "weight": 2,
+     "note": "smaller format, yurt furnishings/bags/mantles"
+    },
+    {
+     "field": "object_type",
+     "values": [
+      "bag",
+      "garment"
+     ],
+     "weight": 1,
+     "note": "bags/mantles"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "iroqi"
+     ],
+     "weight": 1,
+     "note": "bags cross-stitch/iroki"
+    }
+   ],
+   "against": [
+    {
+     "field": "layout",
+     "values": [
+      "field_border",
+      "central_medallion"
+     ],
+     "weight": 1,
+     "note": "large dowry panel layout against Lakai small format"
+    }
+   ]
+  },
+  {
+   "id": "turkmen",
+   "name": "Turkmen needlework type (outside UNESCO 02259; separate 2022 element)",
+   "conflicts": [
+    "kesde not defined as one stitch by museum source",
+    "Yomut vs Tekke beyond two objects not established"
+   ],
+   "signals": [
+    {
+     "field": "object_type",
+     "values": [
+      "garment"
+     ],
+     "weight": 2,
+     "note": "garment-centred, chyrpy mantle"
+    },
+    {
+     "field": "layout",
+     "values": [
+      "garment_bands"
+     ],
+     "weight": 2,
+     "note": "tulip/geometric bands"
+    },
+    {
+     "field": "ground_color_family",
+     "values": [
+      "dark_madder"
+     ],
+     "weight": 2,
+     "note": "madder crimson"
+    },
+    {
+     "field": "palette",
+     "values": [
+      "madder_indigo"
+     ],
+     "weight": 2,
+     "note": "madder+indigo, Tekke red/black/yellow/white"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "geometric_gol"
+     ],
+     "weight": 1,
+     "note": "codified geometric"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "loop"
+     ],
+     "weight": 1,
+     "note": "loop stitch per UNESCO 2022 element"
+    }
+   ],
+   "against": [
+    {
+     "field": "object_type",
+     "values": [
+      "panel_cover"
+     ],
+     "weight": 1,
+     "note": "settled-community dowry panel against garment-centred profile"
+    }
+   ]
+  },
+  {
+   "id": "kazakh_biz_keste",
+   "name": "Kazakh biz keste / bedel keste type",
+   "conflicts": [],
+   "signals": [
+    {
+     "field": "layout",
+     "values": [
+      "tuskiiz_wall_hanging"
+     ],
+     "weight": 3,
+     "note": "tuskiiz wall hangings"
+    },
+    {
+     "field": "ground_material",
+     "values": [
+      "velvet_plush_felt"
+     ],
+     "weight": 2,
+     "note": "velvet/plush/felt"
+    },
+    {
+     "field": "motif_types",
+     "values": [
+      "ram_horn"
+     ],
+     "weight": 1,
+     "note": "qoshqar muiiz ram's horn"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "tambour_hook_chain"
+     ],
+     "weight": 2,
+     "note": "biz keste tambour hook chain on kergish frame"
+    },
+    {
+     "field": "stitch",
+     "values": [
+      "padded_satin_relief"
+     ],
+     "weight": 2,
+     "note": "bedel keste padded satin relief"
+    },
+    {
+     "field": "palette",
+     "values": [
+      "multicolor_metallic"
+     ],
+     "weight": 1,
+     "note": "gold/silver thread, beads/coral"
+    }
+   ],
+   "against": []
+  }
+ ]
+}
